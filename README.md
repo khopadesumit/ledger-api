@@ -63,3 +63,14 @@ docker compose -f docker-compose.yml exec -u root -e APP_ENV=test app php bin/ph
 ```bash
 docker compose -f docker-compose.yml exec -u root -e APP_ENV=test app php bin/phpunit tests/Controller/TransferControllerTest.php
 ```
+
+## Time Spent
+
+Approximate time spent building this repository and tests: ~3 hours
+
+## AI Tools and Prompts Used
+
+- Assistant: GitHub Copilot (GPT-5 mini) driven via VS Code Copilot Chat to generate code, tests, and Docker configuration.
+- Prompts included stepwise requests to scaffold Docker, create entities, services, controllers, tests, and debugging commands executed inside WSL.
+
+If you need a detailed prompt log included in the repository, I can add it on request.
